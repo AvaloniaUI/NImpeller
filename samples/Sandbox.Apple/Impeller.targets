@@ -1,7 +1,7 @@
 <Project>
   <!--
     Embeds impeller.framework for the target platform from external/impeller_sdk/<platform>/frameworks/<dir>, where
-    <dir> is the RID root: ios or iossimulator, tvos or tvossimulator, maccatalyst. The NImpeller.Native.<platform>
+    <dir> is the RID root: ios or iossimulator, tvos or tvossimulator, maccatalyst. The Avalonia.NImpeller.Native.<platform>
     packages carry the same frameworks under runtimes/<dir>/native.
   -->
   <PropertyGroup>

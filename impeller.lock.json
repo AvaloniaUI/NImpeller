@@ -8,7 +8,7 @@
   "kind": "stable",
   "patched": true,
   "impellerVersion": "1.4.0",
-  "revision": 6,
+  "revision": 7,
   "assets": {
     "android-arm": {
       "name": "impeller-3.50.0-76d5ee7045-android-arm.tar.gz",

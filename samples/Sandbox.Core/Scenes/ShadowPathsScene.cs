@@ -55,7 +55,7 @@ public sealed class ShadowPathsScene : IScene, IDisposable
             b.Scale(s, s);
             if (i >= 12) ApplyTransform(b, i, t);
             using var path = Shape(i);
-            b.DrawShadow(path, ImpellerColor.FromArgb(160, 0, 0, 0), elevation, 0, 1f);
+            b.DrawShadow(path, ImpellerColor.FromArgb(160, 0, 0, 0), elevation, false, 1f);
             using var fill = Fill(ImpellerColor.FromRgb(235, 238, 245));
             b.DrawPath(path, fill);
             using var outline = Stroke(ImpellerColor.FromRgb(120, 130, 150), 2f);

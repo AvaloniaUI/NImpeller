@@ -44,7 +44,7 @@ public sealed class ShadowsScene : IScene, IDisposable
                 float elevation = k * 2f + k * 22f * (0.5f + 0.5f * MathF.Sin(t * 1.3f + col * 0.8f + row * 0.4f));
 
                 using var path = Shape(col, sx, sy, size, t);
-                b.DrawShadow(path, shadowColor, elevation, transparent ? 1 : 0, 1f);
+                b.DrawShadow(path, shadowColor, elevation, transparent, 1f);
 
                 var color = Hsv(0.02f + col * 0.17f, 0.6f, 0.92f, transparent ? 0.35f : 1f);
                 using var fill = Fill(color);

@@ -31,8 +31,8 @@ partial class Build
     const string RepositoryUrl = "https://github.com/AvaloniaUI/NImpeller";
     const string PackageAuthors = "AvaloniaUI OÜ";
     const string PackageCopyright = "Copyright (c) AvaloniaUI OÜ All Rights Reserved";
-    const string ManagedPackageId = "NImpeller";
-    const string NativeMetaPackageId = "NImpeller.Native";
+    const string ManagedPackageId = "Avalonia.NImpeller";
+    const string NativeMetaPackageId = "Avalonia.NImpeller.Native";
 
     AbsolutePath ArtifactsDirectory => RootDirectory / "artifacts";
     AbsolutePath PackagesDirectory => ArtifactsDirectory / "packages";
@@ -193,8 +193,8 @@ partial class Build
             .SetProperty("DebugType", "embedded")
             .SetProperty("ContinuousIntegrationBuild", true));
 
-        var dll = Directory.GetFiles(build / "bin" / "NImpeller", "NImpeller.dll", SearchOption.AllDirectories)
-            .SingleOrDefault() ?? throw new Exception($"NImpeller.dll not found under {build}");
+        var dll = Directory.GetFiles(build / "bin" / "NImpeller", $"{ManagedPackageId}.dll", SearchOption.AllDirectories)
+            .SingleOrDefault() ?? throw new Exception($"{ManagedPackageId}.dll not found under {build}");
         return (AbsolutePath)dll;
     }
 
@@ -304,11 +304,11 @@ partial class Build
         {
             var builder = NewBuilder(ManagedPackageId, version, nimpellerCommit, "MIT",
                 $".NET bindings for Flutter's Impeller 2D renderer (impeller.h). {origin}");
-            AddFile(builder, managedDll, "lib/net10.0/NImpeller.dll");
+            AddFile(builder, managedDll, $"lib/net10.0/{ManagedPackageId}.dll");
             builder.DependencyGroups.Add(new PackageDependencyGroup(NuGetFramework.Parse("net10.0"),
                 new[] { new PackageDependency(NativeMetaPackageId, exact) }));
             AddReadme(builder, staging, ManagedPackageId, $"""
-                # NImpeller
+                # {ManagedPackageId}
 
                 {OriginTable(pin)}
                 """);
@@ -319,7 +319,7 @@ partial class Build
     }
 
     /// <summary>
-    /// NImpeller.Native.&lt;platform&gt; with impeller.framework per framework directory, as the .NET Apple SDK takes
+    /// Avalonia.NImpeller.Native.&lt;platform&gt; with impeller.framework per framework directory, as the .NET Apple SDK takes
     /// them from runtimes/&lt;RID root&gt;/native (the Mac Catalyst framework zipped, since NuGet cannot hold its
     /// symbolic links), and its .Symbols package with the dSYMs under symbols/, which the app build does not copy.
     /// </summary>

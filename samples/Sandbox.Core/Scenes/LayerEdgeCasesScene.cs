@@ -213,7 +213,7 @@ public sealed class LayerEdgeCasesScene : IScene, IDisposable
             {
                 b.Scale(1.618f, 1.618f);
                 using var path = Path(pb => pb.AddRect(Rect(0, 0, 200, 100)));
-                b.DrawShadow(path, new ImpellerColor(), 15, 0, 1);
+                b.DrawShadow(path, new ImpellerColor(), 15, false, 1);
                 break;
             }
             default:

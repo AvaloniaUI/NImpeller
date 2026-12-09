@@ -74,13 +74,13 @@ The version comes from the lock: Flutter `3.50.0` is `3.50.0`, or `3.50.0.N` wit
 
 The archives of every RID and Apple platform and the bindings are staged in `artifacts/staging/<version>/` (`external/impeller_sdk` and `Generated/Bindings.g.cs` are not touched). The target checks that `impeller.h` is the same everywhere and that the host native library matches the generated `IMPELLER_VERSION`, and runs the unit tests. Packages go to `artifacts/packages/`:
 
-- `NImpeller`: managed bindings, depends on `NImpeller.Native` (exact version)
-- `NImpeller.Native`: meta package that depends on every RID and Apple platform package
-- `NImpeller.Native.<rid>`: the library in `runtimes/<rid>/native/`
-- `NImpeller.Native.<rid>.Symbols`: its debug symbols (`.so.debug`, `.dylib.dSYM` or `.dll.pdb`) in `runtimes/<rid>/native/`, next to the library
-- `NImpeller.Native.ios`, `.tvos`: `impeller.framework` in `runtimes/<ios|tvos>/native/` and `runtimes/<ios|tvos>simulator/native/`
-- `NImpeller.Native.maccatalyst`: `runtimes/maccatalyst/native/impeller.framework.zip` (the versioned framework; NuGet cannot hold its symbolic links)
-- `NImpeller.Native.<platform>.Symbols`: the dSYMs in `symbols/<RID root>/impeller.framework.dSYM`, outside `runtimes/` so apps do not embed them
+- `Avalonia.NImpeller`: managed bindings, depends on `Avalonia.NImpeller.Native` (exact version)
+- `Avalonia.NImpeller.Native`: meta package that depends on every RID and Apple platform package
+- `Avalonia.NImpeller.Native.<rid>`: the library in `runtimes/<rid>/native/`
+- `Avalonia.NImpeller.Native.<rid>.Symbols`: its debug symbols (`.so.debug`, `.dylib.dSYM` or `.dll.pdb`) in `runtimes/<rid>/native/`, next to the library
+- `Avalonia.NImpeller.Native.ios`, `.tvos`: `impeller.framework` in `runtimes/<ios|tvos>/native/` and `runtimes/<ios|tvos>simulator/native/`
+- `Avalonia.NImpeller.Native.maccatalyst`: `runtimes/maccatalyst/native/impeller.framework.zip` (the versioned framework; NuGet cannot hold its symbolic links)
+- `Avalonia.NImpeller.Native.<platform>.Symbols`: the dSYMs in `symbols/<RID root>/impeller.framework.dSYM`, outside `runtimes/` so apps do not embed them
 
 On iOS, tvOS and Mac Catalyst, NImpeller loads `@rpath/impeller.framework/impeller` (`ImpellerNativeLibrary`); elsewhere `impeller` is found by the default probing.
 

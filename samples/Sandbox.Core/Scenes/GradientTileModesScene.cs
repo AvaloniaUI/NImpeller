@@ -1,5 +1,5 @@
 using System.Diagnostics;
-using NImpeller;
+using Avalonia.NImpeller;
 using static Sandbox.Scenes.Draw;
 
 namespace Sandbox.Scenes;

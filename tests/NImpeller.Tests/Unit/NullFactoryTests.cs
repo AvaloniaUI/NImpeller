@@ -1,7 +1,7 @@
-using NImpeller;
+using Avalonia.NImpeller;
 using Xunit;
 
-namespace NImpeller.Tests.Unit;
+namespace Avalonia.NImpeller.Tests.Unit;
 
 /// <summary>
 /// Nullable <c>*New</c> factories must surface a native <c>nullptr</c> as a null wrapper. CPU-only.

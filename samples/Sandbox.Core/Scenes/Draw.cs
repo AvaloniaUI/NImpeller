@@ -1,4 +1,4 @@
-using NImpeller;
+using Avalonia.NImpeller;
 
 namespace Sandbox.Scenes;
 

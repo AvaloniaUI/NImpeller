@@ -1,7 +1,7 @@
-using NImpeller.Tests.Scenes;
+using Avalonia.NImpeller.Tests.Scenes;
 using Xunit;
 
-namespace NImpeller.Tests.Headless;
+namespace Avalonia.NImpeller.Tests.Headless;
 
 public sealed class ImpellerGLFixture : IDisposable
 {

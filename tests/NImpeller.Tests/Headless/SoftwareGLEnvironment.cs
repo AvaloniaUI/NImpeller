@@ -1,7 +1,7 @@
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 
-namespace NImpeller.Tests.Headless;
+namespace Avalonia.NImpeller.Tests.Headless;
 
 internal static partial class SoftwareGLEnvironment
 {

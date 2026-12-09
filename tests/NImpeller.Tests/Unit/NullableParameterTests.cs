@@ -1,7 +1,7 @@
-using NImpeller;
+using Avalonia.NImpeller;
 using Xunit;
 
-namespace NImpeller.Tests.Unit;
+namespace Avalonia.NImpeller.Tests.Unit;
 
 /// <summary>
 /// Parameters the header marks <c>IMPELLER_NULLABLE</c> accept <c>null</c>. CPU-only: recording a

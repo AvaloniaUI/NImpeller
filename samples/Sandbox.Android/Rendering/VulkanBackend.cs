@@ -1,4 +1,4 @@
-using NImpeller;
+using Avalonia.NImpeller;
 using Sandbox.Android.Interop;
 
 namespace Sandbox.Android.Rendering;

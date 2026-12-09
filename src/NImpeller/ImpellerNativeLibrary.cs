@@ -3,7 +3,7 @@ using System.Reflection;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 
-namespace NImpeller;
+namespace Avalonia.NImpeller;
 
 /// <summary>
 /// On iOS, tvOS and Mac Catalyst the native library is <c>impeller.framework</c>, which P/Invoke does not probe for

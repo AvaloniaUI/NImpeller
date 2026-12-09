@@ -1,6 +1,6 @@
 using System.Numerics;
 
-namespace NImpeller;
+namespace Avalonia.NImpeller;
 
 public partial struct ImpellerMatrix
 {

@@ -1,8 +1,8 @@
 using System;
-using NImpeller;
+using Avalonia.NImpeller;
 using Xunit;
 
-namespace NImpeller.Tests.Unit;
+namespace Avalonia.NImpeller.Tests.Unit;
 
 public sealed class FontRegistrationTests
 {

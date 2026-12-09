@@ -1,7 +1,7 @@
-using NImpeller.Tests.Headless;
+using Avalonia.NImpeller.Tests.Headless;
 using Xunit;
 
-namespace NImpeller.Tests;
+namespace Avalonia.NImpeller.Tests;
 
 [Collection(ImpellerGLCollection.Name)]
 public sealed class TextureInteropTests

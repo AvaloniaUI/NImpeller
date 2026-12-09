@@ -1,4 +1,4 @@
-namespace NImpeller;
+namespace Avalonia.NImpeller;
 
 public partial record struct ImpellerColor
 {

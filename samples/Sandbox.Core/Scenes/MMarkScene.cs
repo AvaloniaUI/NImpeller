@@ -1,6 +1,6 @@
 using System;
 using System.Collections.Generic;
-using NImpeller;
+using Avalonia.NImpeller;
 
 namespace Sandbox.Scenes;
 

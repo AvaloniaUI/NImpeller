@@ -2,6 +2,7 @@
 
     <PropertyGroup>
         <AssemblyName>Avalonia.NImpeller</AssemblyName>
+        <RootNamespace>Avalonia.NImpeller</RootNamespace>
         <Nullable>enable</Nullable>
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
         <DisableRuntimeMarshalling>true</DisableRuntimeMarshalling>

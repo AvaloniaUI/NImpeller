@@ -1,6 +1,6 @@
 using System.IO.Compression;
 
-namespace NImpeller.Tests.Headless;
+namespace Avalonia.NImpeller.Tests.Headless;
 
 /// <summary>
 /// Clankered Image format for storing RGBA pixel data in a compact, lossless way. Used for baseline images in headless tests.

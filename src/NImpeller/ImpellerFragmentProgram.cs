@@ -1,7 +1,7 @@
 using System;
 using System.Runtime.InteropServices;
 
-namespace NImpeller;
+namespace Avalonia.NImpeller;
 
 public partial class ImpellerFragmentProgram
 {

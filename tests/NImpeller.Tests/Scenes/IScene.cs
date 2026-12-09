@@ -1,6 +1,6 @@
-using NImpeller;
+using Avalonia.NImpeller;
 
-namespace NImpeller.Tests.Scenes;
+namespace Avalonia.NImpeller.Tests.Scenes;
 
 public sealed class SceneParameters
 {

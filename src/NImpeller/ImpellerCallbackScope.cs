@@ -1,7 +1,7 @@
 using System;
 using System.Runtime.InteropServices;
 
-namespace NImpeller;
+namespace Avalonia.NImpeller;
 
 /// <summary>
 /// Keeps a callback alive for one native call and passes it as the callback's user data.

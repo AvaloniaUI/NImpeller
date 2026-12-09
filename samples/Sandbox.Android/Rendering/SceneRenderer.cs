@@ -3,7 +3,7 @@ using Android.OS;
 using Android.Runtime;
 using Android.Util;
 using Android.Views;
-using NImpeller;
+using Avalonia.NImpeller;
 using Sandbox.Android.Interop;
 
 namespace Sandbox.Android.Rendering;

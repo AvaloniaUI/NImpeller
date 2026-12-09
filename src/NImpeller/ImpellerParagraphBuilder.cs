@@ -2,7 +2,7 @@
 using System;
 using System.Text;
 
-namespace NImpeller;
+namespace Avalonia.NImpeller;
 public partial class ImpellerParagraphBuilder
 {
     /// <summary>

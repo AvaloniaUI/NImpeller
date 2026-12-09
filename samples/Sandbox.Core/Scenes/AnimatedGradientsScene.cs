@@ -1,6 +1,6 @@
 using System;
 using System.Diagnostics;
-using NImpeller;
+using Avalonia.NImpeller;
 
 namespace Sandbox.Scenes;
 

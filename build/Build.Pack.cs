@@ -203,7 +203,7 @@ partial class Build
         // Global properties flow to the NImpeller ProjectReference and override Impeller.targets'
         // ImpellerSdkDirectory, so the tests load the staged native library.
         var project = RootDirectory / "tests" / "NImpeller.Tests" / "NImpeller.Tests.csproj";
-        DotNet($"test --project {project} -c Release --artifacts-path {build} -p:NImpellerBindingsFile={bindings} -p:ImpellerSdkDirectory={sdk} --filter-namespace NImpeller.Tests.Unit",
+        DotNet($"test --project {project} -c Release --artifacts-path {build} -p:NImpellerBindingsFile={bindings} -p:ImpellerSdkDirectory={sdk} --filter-namespace Avalonia.NImpeller.Tests.Unit",
             workingDirectory: RootDirectory);
     }
 

@@ -2,7 +2,7 @@ using System.Diagnostics;
 using System.Numerics;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
-using NImpeller;
+using Avalonia.NImpeller;
 using static Sandbox.Scenes.Draw;
 
 namespace Sandbox.Scenes;

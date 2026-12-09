@@ -2,7 +2,7 @@ using System.Diagnostics;
 using CoreGraphics;
 using Metal;
 using MetalKit;
-using NImpeller;
+using Avalonia.NImpeller;
 using Sandbox.Scenes;
 
 namespace Sandbox.Apple;

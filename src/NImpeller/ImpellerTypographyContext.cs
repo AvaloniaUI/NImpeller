@@ -2,7 +2,7 @@ using System;
 using System.Runtime.CompilerServices;
 using System.Runtime.InteropServices;
 
-namespace NImpeller;
+namespace Avalonia.NImpeller;
 
 public unsafe partial class ImpellerTypographyContext
 {

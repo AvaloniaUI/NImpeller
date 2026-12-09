@@ -1,6 +1,6 @@
 using System;
 
-namespace NImpeller;
+namespace Avalonia.NImpeller;
 
 static partial class UnsafeNativeMethods
 {

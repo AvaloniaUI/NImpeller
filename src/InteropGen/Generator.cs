@@ -80,10 +80,10 @@ class Generator
         
         
         
-        var gns = "global::NImpeller";
+        var gns = "global::Avalonia.NImpeller";
         gen.Line("using System;");
         gen.Line("#nullable enable");
-        using (gen.Line("namespace NImpeller").Scope())
+        using (gen.Line("namespace Avalonia.NImpeller").Scope())
         {
             foreach (var nEnum in model.Enums)
             {

@@ -2,7 +2,7 @@ using System;
 using System.Diagnostics.CodeAnalysis;
 using System.Runtime.InteropServices;
 
-namespace NImpeller;
+namespace Avalonia.NImpeller;
 
 abstract class ImpellerHandle : SafeHandle
 {

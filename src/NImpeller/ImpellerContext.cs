@@ -1,7 +1,7 @@
 using System;
 // ReSharper disable InconsistentNaming
 
-namespace NImpeller;
+namespace Avalonia.NImpeller;
 
 public unsafe partial class ImpellerContext
 {

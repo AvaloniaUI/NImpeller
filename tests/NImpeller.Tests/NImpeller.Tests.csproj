@@ -8,7 +8,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
-    <RootNamespace>NImpeller.Tests</RootNamespace>
+    <RootNamespace>Avalonia.NImpeller.Tests</RootNamespace>
 
     <!-- xUnit v3 test projects are executables. -->
     <OutputType>Exe</OutputType>

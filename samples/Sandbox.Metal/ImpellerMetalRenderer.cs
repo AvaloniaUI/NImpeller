@@ -1,6 +1,6 @@
 using System.Diagnostics;
 using System.Runtime.Versioning;
-using NImpeller;
+using Avalonia.NImpeller;
 using Sandbox.MacInterop;
 using SharpMetal.Metal;
 

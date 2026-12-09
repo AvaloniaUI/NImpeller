@@ -1,7 +1,7 @@
 using System.Runtime.Versioning;
 using Microsoft.Extensions.Logging;
 using Microsoft.Extensions.Logging.Abstractions;
-using NImpeller;
+using Avalonia.NImpeller;
 using Sandbox.MacInterop;
 using SharpMetal.Metal;
 using SharpMetal.ObjectiveCCore;

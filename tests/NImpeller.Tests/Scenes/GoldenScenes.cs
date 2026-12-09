@@ -1,8 +1,8 @@
 using System.Numerics;
 using System.Runtime.CompilerServices;
-using NImpeller;
+using Avalonia.NImpeller;
 
-namespace NImpeller.Tests.Scenes;
+namespace Avalonia.NImpeller.Tests.Scenes;
 
 internal static class Draw
 {

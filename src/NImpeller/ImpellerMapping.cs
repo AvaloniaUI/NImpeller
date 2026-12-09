@@ -1,7 +1,7 @@
 using System;
 using System.Runtime.InteropServices;
 
-namespace NImpeller;
+namespace Avalonia.NImpeller;
 
 /// <summary>
 /// A block of unmanaged, natively-addressable, memory handed to Impeller.

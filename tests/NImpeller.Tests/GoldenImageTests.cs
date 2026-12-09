@@ -1,10 +1,10 @@
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
-using NImpeller.Tests.Headless;
-using NImpeller.Tests.Scenes;
+using Avalonia.NImpeller.Tests.Headless;
+using Avalonia.NImpeller.Tests.Scenes;
 using Xunit;
 
-namespace NImpeller.Tests;
+namespace Avalonia.NImpeller.Tests;
 
 /// <summary>
 /// Golden-image regression tests: render a deterministic scene offscreen and compare the pixels

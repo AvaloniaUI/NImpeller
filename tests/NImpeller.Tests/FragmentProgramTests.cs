@@ -1,8 +1,8 @@
-using NImpeller.Tests.Headless;
-using NImpeller.Tests.Scenes;
+using Avalonia.NImpeller.Tests.Headless;
+using Avalonia.NImpeller.Tests.Scenes;
 using Xunit;
 
-namespace NImpeller.Tests;
+namespace Avalonia.NImpeller.Tests;
 
 /// <summary>
 /// Fragment-program color sources and image filters against a real context. Rendering is covered

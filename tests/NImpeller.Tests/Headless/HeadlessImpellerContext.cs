@@ -1,6 +1,6 @@
 using System.Collections.Concurrent;
-using NImpeller;
-using NImpeller.Tests.Scenes;
+using Avalonia.NImpeller;
+using Avalonia.NImpeller.Tests.Scenes;
 using Silk.NET.Core.Contexts;
 using Silk.NET.OpenGLES;
 using Silk.NET.SDL;
@@ -8,7 +8,7 @@ using Thread = System.Threading.Thread;
 using PixelFormat = Silk.NET.OpenGLES.PixelFormat;
 using PixelType = Silk.NET.OpenGLES.PixelType;
 
-namespace NImpeller.Tests.Headless;
+namespace Avalonia.NImpeller.Tests.Headless;
 
 internal sealed unsafe class HeadlessImpellerContext : IDisposable
 {
